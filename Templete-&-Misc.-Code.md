@@ -17,7 +17,7 @@ JavaScript Links and code review:
 
 HTML Links used: 
 
-[1]W3Schools, “HTML tables,” W3schools.com, 2019. https://www.w3schools.com/html/html_tables.asp
+[6]W3Schools, “HTML tables,” W3schools.com, 2019. https://www.w3schools.com/html/html_tables.asp
 
-[1]W3Schools, “HTML Images,” W3schools.com, 2019. https://www.w3schools.com/html/html_images.asp
+[7]W3Schools, “HTML Images,” W3schools.com, 2019. https://www.w3schools.com/html/html_images.asp
 ‌
