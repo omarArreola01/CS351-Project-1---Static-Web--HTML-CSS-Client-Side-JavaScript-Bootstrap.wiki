@@ -1,5 +1,7 @@
 This Demo Shows the various stages of creating a account:
 
+Here is the video link: https://youtu.be/7l9HJTVBvus
+
 What is first displayed is the createAccount.html that is blank. The nav bar in the createAccount.html uses bootstrap this is so the nav is acsessiable and useable at lower resolutions. 
 
 <img width="1506" alt="Screenshot 2024-02-27 at 11 19 06 AM" src="https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/f6f9b451-f01a-4bf9-9744-a5e7353f2b49">
