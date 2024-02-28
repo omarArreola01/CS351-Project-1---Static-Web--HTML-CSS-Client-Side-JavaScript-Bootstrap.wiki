@@ -30,3 +30,18 @@ List of navigation items `(<ul class="navbar-nav">)` aligned to the right (ms-au
 "Shop" link `(<a class="nav-link">)` leading to "shop.html".
 "Account" link `(<a class="nav-link">)` leading to "account.html".
 This code it creates a navigation bar with branding, collapsible navigation links, and two navigation items for "Shop" and "Account".
+
+For javascript code was created for the validation of user inputs. This HTML code represents a form for creating a user account.
+
+The form includes fields for the user to input:
+Username
+Password
+Email
+Street
+City
+State
+Zip code
+Phone number
+
+Each input field has a corresponding label and placeholder text to guide the user.
+The password field has a validation requirement: it must be at least 6 characters long. This validation message is initially hidden but will be displayed if the condition is not met. Similarly, the email, street, city, state, zip code, and phone number fields have validation messages for specific formats or requirements, which are initially hidden but will be displayed if the input does not meet the criteria. The form includes a "Create Account" button to submit the user's information. There's an `onsubmit` attribute in the form tag, calling a JavaScript function named `validateForm()`. This function is likely responsible for validating the form inputs before submission and returning true if the form is valid and false if there are errors.
