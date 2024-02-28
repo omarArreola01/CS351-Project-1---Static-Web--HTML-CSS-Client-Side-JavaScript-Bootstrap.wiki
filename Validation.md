@@ -6,7 +6,7 @@ In the css file validation I did not receive from the validation website.
 <img width="1512" alt="Screenshot 2024-02-27 at 10 38 44 AM" src="https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/28449c1d-fd84-4f6e-bb54-265077baa9a8">
 
 Homepage HTML Validation:
-In the HTML file validation, I did not receive from the validation website. I did show that I was missing <H1> in my code that I had to look back through my code for it. 
+In the HTML file validation, I did not receive from the validation website. I did show that I was missing "<H1>" in my code that I had to look back through my code for it. 
 
 <img width="1479" alt="Screenshot 2024-02-27 at 11 09 08 AM" src="https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/82f17eda-579c-4db5-be21-a3baa84645cc">
 
