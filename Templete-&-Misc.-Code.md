@@ -1,4 +1,6 @@
-Boot Strap Links and Code review:
+BootStrap Links and Code review:
+
+Description of the Code used is on the first page.
 
 [1]M. O. contributors Jacob Thornton, and Bootstrap, “Carousel,” getbootstrap.com. https://getbootstrap.com/docs/4.0/components/carousel/
 
