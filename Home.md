@@ -15,4 +15,4 @@ In the project, I used various elements from Bootstrap to create my code. First,
 
 `<div class="carousel-inner">` This is where the slides of the carousel are placed. It contains several <div> elements with the class "carousel-item", each representing a slide in the carousel. The first slide (<div class="carousel-item active">) has the "active" class, indicating it is the first slide shown.
 
-Each `<div class="carousel-item">...</div>` contains an <img> tag with the class "d-block w-100" which ensures that the image fills the width of its container. Each image (<img>) has a source (src) attribute pointing to different image files (e.g., "photos/p_12.jpg", "photos/p_10.jpg", etc.), and an alt attribute providing alternative text for the image.
+Each `<div class="carousel-item">...</div>` contains a <img> tag with the class "d-block w-100" which ensures that the image fills the width of its container. Each image (<img>) has a source src pointing to different image files (e.g., "photos/p_12.jpg", "photos/p_10.jpg", etc.), and an alt attribute providing alternative text for the image.
