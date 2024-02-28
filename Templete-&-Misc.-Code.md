@@ -1,20 +1,23 @@
 Boot Strap Links and Code review:
 
-https://getbootstrap.com/docs/4.0/components/carousel/
+[1]M. O. contributors Jacob Thornton, and Bootstrap, “Carousel,” getbootstrap.com. https://getbootstrap.com/docs/4.0/components/carousel/
 
-https://getbootstrap.com/docs/4.0/components/navbar/
+
+[2]M. O. contributors Jacob Thornton, and Bootstrap, “Navbar,” getbootstrap.com. https://getbootstrap.com/docs/4.0/components/navbar/
 
 JavaScript Links and code review:
 
-https://www.w3schools.com/js/js_variables.asp
+[3]W3Schools, “JavaScript Variables,” W3schools.com, 2019. https://www.w3schools.com/js/js_variables.asp
 
-https://www.w3schools.com/js/js_input_examples.asp
+[4]“JavaScript HTML Input Examples,” www.w3schools.com. https://www.w3schools.com/js/js_input_examples.asp
 
-https://www.w3schools.com/js/js_validation.asp
+[5]W3Schools, “JavaScript Form Validation,” W3schools.com, 2019. https://www.w3schools.com/js/js_validation.asp
+‌
 
 
 HTML Links used: 
 
-https://www.w3schools.com/html/html_tables.asp
+[1]W3Schools, “HTML tables,” W3schools.com, 2019. https://www.w3schools.com/html/html_tables.asp
 
-https://www.w3schools.com/html/html_images.asp
+[1]W3Schools, “HTML Images,” W3schools.com, 2019. https://www.w3schools.com/html/html_images.asp
+‌
