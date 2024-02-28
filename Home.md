@@ -9,7 +9,9 @@ Demo Video:
 
 Description of CSS and Bootstrap: 
 
-In the project, I used various elements from Bootstrap to create my code. First, on the homepage.html I used a carousel to swipe through a set amount of images as time passed. This HTML code defines a carousel using Bootstrap's Carousel component. First
+In the project, I used various elements from Bootstrap to create my code. First, on the homepage.html I used a carousel to swipe through a set amount of images as time passed. This HTML code defines a carousel using Bootstrap's Carousel component. 
+
+First:
 
 `<div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel"> `This is the main container for the carousel. It has an ID of "carouselExampleSlidesOnly" and classes "carousel" and "slide". The attribute data-ride="carousel" indicates that the carousel should automatically cycle through the slides.
 
