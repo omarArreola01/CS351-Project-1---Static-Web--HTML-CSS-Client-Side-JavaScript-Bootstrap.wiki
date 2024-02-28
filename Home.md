@@ -23,10 +23,10 @@ Second for the navigation bar:
 
 The code represents a responsive navigation bar built using the Bootstrap framework. What it consists of:
 
-Branding link (<a class="navbar-brand">) leading to "home.html".
-Toggler button (<button class="navbar-toggler">) for collapsing/expanding navigation links on small screens.
-Collapsible navigation links (<div class="collapse navbar-collapse">) targeted by the toggler button.
-List of navigation items (<ul class="navbar-nav">) aligned to the right (ms-auto):
-"Shop" link (<a class="nav-link">) leading to "shop.html".
-"Account" link (<a class="nav-link">) leading to "account.html".
+Branding link `(<a class="navbar-brand">)` leading to "home.html".
+Toggler button `(<button class="navbar-toggler">)` for collapsing/expanding navigation links on small screens.
+Collapsible navigation links `(<div class="collapse navbar-collapse">)` targeted by the toggler button.
+List of navigation items `(<ul class="navbar-nav">)` aligned to the right (ms-auto):
+"Shop" link `(<a class="nav-link">)` leading to "shop.html".
+"Account" link `(<a class="nav-link">)` leading to "account.html".
 This code it creates a navigation bar with branding, collapsible navigation links, and two navigation items for "Shop" and "Account".
