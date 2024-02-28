@@ -1,6 +1,8 @@
 Validation: 
 CSS Style Validation:
 
+In the css file validation I did not receive any errors they only thing I received was
+
 <img width="1512" alt="Screenshot 2024-02-27 at 10 38 44 AM" src="https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/28449c1d-fd84-4f6e-bb54-265077baa9a8">
 
 Homepage HTML Validation:
