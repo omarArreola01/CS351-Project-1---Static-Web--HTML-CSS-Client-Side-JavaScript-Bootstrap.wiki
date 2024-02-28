@@ -1,0 +1,7 @@
+![IMG_2027](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/d7fbac5b-4cc3-4550-adc2-462bdaa1a4e2)
+![IMG_2031](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/043f7d67-18bd-4aeb-92b2-4b4b610c369d)
+![IMG_2032](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/ce9e6242-9e5f-4b71-a383-975c7cbdf708)
+![IMG_2033](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/3654e23f-a506-485a-bbce-46c1c3e21005)
+![IMG_2034](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/0a1b431a-fe2a-4833-b68d-6ac2f03e5bfb)
+![IMG_2035](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/df4ea9b6-fbc0-4999-8879-0b55a8551e83)
+![IMG_2036](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/f386b0fd-f336-4d9c-aef4-12a0d9238ad5)
