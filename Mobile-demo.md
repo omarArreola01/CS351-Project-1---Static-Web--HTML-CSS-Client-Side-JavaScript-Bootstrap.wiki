@@ -1,3 +1,5 @@
+The screen size is 12.9” (327.7 mm) diagonal with a resolution of 2732 x 2048 px; 264 ppi. The Apple iPad Pro - 12.9" (4th Gen)
+
 ![IMG_2027](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/d7fbac5b-4cc3-4550-adc2-462bdaa1a4e2)
 ![IMG_2031](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/043f7d67-18bd-4aeb-92b2-4b4b610c369d)
 ![IMG_2032](https://github.com/omarArreola01/CS351-Project-1---Static-Web--HTML-CSS-Client-Side-JavaScript-Bootstrap/assets/149420734/ce9e6242-9e5f-4b71-a383-975c7cbdf708)
